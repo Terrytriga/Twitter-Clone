@@ -15,7 +15,7 @@ export const tweetsData = [
         uuid: '4b161eee-c0f5-4545-9c4b-8562944223ee',
     },    
     {
-        handle: `@Elon ✅`,
+        handle: `@Elon Musk ✅`,
     profilePic: DEFAULT_AVATAR,
         likes: 6500,
         retweets: 234,
@@ -37,7 +37,7 @@ export const tweetsData = [
         uuid: '3c23454ee-c0f5-9g9g-9c4b-77835tgs2',
     },
         {
-        handle: `@NoobCoder12`,
+        handle: `@NoobCoder122`,
     profilePic: DEFAULT_AVATAR,
         likes: 10,
         retweets: 3,
